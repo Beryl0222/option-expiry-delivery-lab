@@ -1,0 +1,4 @@
+mark,contract,known,reference_price,margin_rate
+V1,FE09,2026-05-21T01:00:00Z,108,0.14
+V2,FE09,2026-05-21T01:04:00Z,109,0.16
+V3,CU10,2026-05-21T01:05:00Z,100,0.17
