@@ -1,0 +1,5 @@
+request,at,account,series,action,quantity,priority
+Q1,2026-05-20T07:00:00Z,A1,C90,waive,2,3
+Q2,2026-05-20T07:05:00Z,A1,P110,waive,1,2
+Q3,2026-05-20T07:13:00Z,A3,C112,exercise,2,1
+Q4,2026-05-20T07:16:00Z,A1,C90,waive,5,3

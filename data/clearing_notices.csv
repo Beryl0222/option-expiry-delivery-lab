@@ -1,0 +1,7 @@
+version,known,seat,series,kind,account,lots,replaces
+N1,2026-05-20T08:10:00Z,S1,C90,seat_short,,6,
+N2,2026-05-20T08:10:00Z,S1,P110,seat_short,,4,
+N3,2026-05-20T08:10:00Z,S1,C90,take,A1,5,
+N4,2026-05-20T08:10:00Z,S1,P110,take,A1,2,
+N5,2026-05-20T08:10:00Z,S1,C112,take,A3,2,
+N6,2026-05-21T01:02:00Z,S1,C90,seat_short,,3,N1

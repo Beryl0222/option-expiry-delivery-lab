@@ -1,0 +1,11 @@
+account,seat,contract,units,rank,blocked
+A1,S1,C90,8,0,1
+A1,S1,P110,3,0,0
+A2,S1,P110,-9,1,0
+A2,S1,C90,-4,1,0
+A3,S1,C90,-7,2,0
+A3,S1,C112,3,0,0
+A1,S1,FE09,-5,0,
+A2,S1,FE09,2,0,
+A3,S1,CU10,2,0,
+A3,S1,C95,-12,2,0

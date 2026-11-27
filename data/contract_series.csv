@@ -1,0 +1,5 @@
+series,underlier,kind,strike,multiple,expires,automatic_tick
+C90,FE09,call,90,10,2026-05-20,0.10
+P110,FE09,put,110,10,2026-05-20,0.10
+C112,FE09,call,112,10,2026-05-20,0.10
+C95,CU10,call,95,5,2026-05-20,0.10
